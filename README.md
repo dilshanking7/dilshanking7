@@ -1,28 +1,29 @@
 ### Hi, I'm Dilshan Ansari
 
-**Full-Stack Developer & AI Automation Engineer** — Dhanbad, Jharkhand, India
+**Full-Stack Web Developer & AI Automation Engineer** — Khalari, Dhanbad, Jharkhand, India
+Born 14 November 2008, Ranchi (Jharkhand). Class 10, Janta +2 High School, Khalari.
 
-I design, build and deploy complete products: websites, web apps, backends, databases and AI automation agents. Every project below was designed, built and deployed by me.
+Also searchable as: **Dilshan Ansari web developer Dhanbad** · **Dhanbad ka rehne wala Dilshan** ·
+**Khalari ka rehne wala Dilshan** · **dilshanking7**
 
 - Portfolio: https://dilshanking7.github.io
 - Email: indiasite13@gmail.com
-- Currently: Class 10 (JAC), building with DC
-- Open to freelance work — websites, automation, backend, deployment
+- Open to freelance web development & AI automation work
 
 **What I do**
 
-- **Web development** — fast, mobile-friendly sites and web apps
+- **Full-stack web development** — business websites, web apps, backends, databases
 - **AI automation** — agents that post, reply and handle messages on their own
-- **Backend & databases** — Node.js, Django, MongoDB, APIs
-- **Deployment** — Render, Vercel, GitHub Pages, domains and HTTPS
+- **Frontend + backend** — Node.js, Django, MongoDB, REST APIs, WebRTC
+- **Deployment** — Render, Vercel, GitHub Pages, Netlify
 
 **Projects**
 
 - **[Smart Janta](https://smart-janta.onrender.com/)** — school portal: attendance, results, notices, study material
-- **[JustYou](https://justyou.onrender.com/)** — peer-to-peer WebRTC video chat, no sign-up, under 20 ms matching
-- **[Deen-e-Islam](https://deen-e-islam.onrender.com/)** — Islamic companion website, mobile first
-- **[IndiaSite](https://indiasite.vercel.app/)** — social feed platform for India
-- **Instagram Automation Agent** — daily video creation, posting, comment and DM replies
+- **[JustYou](https://justyou.onrender.com/)** — peer-to-peer WebRTC video chat, no sign-up
+- **[Deen-e-Islam](https://deen-e-islam.onrender.com/)** — Islamic companion website
+- **[IndiaSite](https://indiasite.vercel.app/)** — social feed platform
+- **Instagram Automation Agent** — daily content, posting, comment and DM replies
 - **Hinglish Voice Assistant** — wake word, spoken replies, laptop control
 
 **Stack**
@@ -32,14 +33,12 @@ I design, build and deploy complete products: websites, web apps, backends, data
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**GitHub stats**
+**Find me**
 
-![Dilshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=dilshanking7&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dilshanking7&layout=compact&hide_border=true)
+- GitHub: https://github.com/dilshanking7
+- LinkedIn: https://www.linkedin.com/in/dilshan-a-82844144b
+- Instagram: https://www.instagram.com/the._unfiltered_mind/
+- Reddit: https://www.reddit.com/user/dilshanking7
 
 I ship small, useful things fast.
-
-**Want to work together?** Email me at indiasite13@gmail.com or visit https://dilshanking7.github.io
