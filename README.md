@@ -4,7 +4,7 @@
 Born 14 November 2008, Ranchi (Jharkhand). Class 10, Janta +2 High School, Khalari.
 
 Also searchable as: **Dilshan Ansari web developer Dhanbad** · **Dhanbad ka rehne wala Dilshan** ·
-**Khalari ka rehne wala Dilshan** · **dilshanking7**
+**Khalari ka rehne wala Dilshan** · **dilshanking7** · **who is dilshanking7**
 
 - Portfolio: https://dilshanking7.github.io
 - Email: indiasite13@gmail.com
@@ -37,8 +37,9 @@ Also searchable as: **Dilshan Ansari web developer Dhanbad** · **Dhanbad ka reh
 **Find me**
 
 - GitHub: https://github.com/dilshanking7
-- LinkedIn: https://www.linkedin.com/in/dilshan-a-82844144b
+- LinkedIn: https://www.linkedin.com/in/dilshanking7/
 - Instagram: https://www.instagram.com/the._unfiltered_mind/
+- Facebook: https://www.facebook.com/profile.php?id=61596043923837
 - Reddit: https://www.reddit.com/user/dilshanking7
 
 I ship small, useful things fast.
