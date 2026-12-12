@@ -1,4 +1,3 @@
-```markdown
 <!-- =====================================================================
      GITHUB PROFILE README — DILSHAN ANSARI (@dilshanking7)
      Animated Gradients + Colorful Stylized SVG Text + Interactive Badges
@@ -244,5 +243,3 @@
   </p>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,25:38BDF8,50:8B5CF6,75:EC4899,100:0F172A&height=145&section=footer&animation=twinkling" alt="Footer Wave Banner" />
 </div>
-
-```
