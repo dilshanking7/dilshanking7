@@ -1,3 +1,4 @@
+```markdown
 <!-- =====================================================================
      GITHUB PROFILE README — DILSHAN ANSARI (@dilshanking7)
      Animated Gradients + Colorful Stylized SVG Text + Interactive Badges
@@ -5,33 +6,11 @@
 
 <!-- TOP ANIMATED MULTI-COLOUR WAVE BANNER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,25:1E3A8A,50:0284C7,75:38BDF8,100:22D3EE&height=235&section=header&text=Dilshan%20Ansari&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%26%20AI%20Automation%20Engineer&descSize=20&descAlignY=57&animation=twinkling" alt="Dilshan Ansari Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dilshan%20Ansari&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Dilshan Ansari Header Banner" />
 </div>
 
-<!-- COLORFUL CURVED / STYLIZED SVG HEADLINE & TYPING EFFECT -->
+<!-- TYPING SVG SUB-HEADER & PROFILE VIEWS -->
 <div align="center">
-  <svg width="100%" height="82" viewBox="0 0 860 82" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="rainbowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#38BDF8">
-          <animate attributeName="stop-color" values="#38BDF8;#A855F7;#EC4899;#22D3EE;#38BDF8" dur="5s" repeatCount="indefinite" />
-        </stop>
-        <stop offset="50%" stop-color="#A855F7">
-          <animate attributeName="stop-color" values="#A855F7;#EC4899;#22D3EE;#38BDF8;#A855F7" dur="5s" repeatCount="indefinite" />
-        </stop>
-        <stop offset="100%" stop-color="#EC4899">
-          <animate attributeName="stop-color" values="#EC4899;#22D3EE;#38BDF8;#A855F7;#EC4899" dur="5s" repeatCount="indefinite" />
-        </stop>
-      </linearGradient>
-      <path id="curvePath" d="M 40,62 Q 430,10 820,62" />
-    </defs>
-    <text font-family="'Segoe UI', 'Fira Code', cursive, sans-serif" font-size="27" font-weight="800" fill="url(#rainbowGrad)" letter-spacing="1.2">
-      <textPath href="#curvePath" startOffset="50%" text-anchor="middle">
-        ✨ Shipping Fast Code, Smart AI &amp; Real Web Apps ✨
-      </textPath>
-    </text>
-  </svg>
-
   <a href="https://dilshanking7.github.io">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=48&lines=I+ship+small%2C+useful+things+fast.+%F0%9F%9A%80;Full-Stack+Web+Developer+%26+AI+Automation+Engineer;Node.js+%7C+Django+%7C+TypeScript+%7C+MongoDB+%7C+WebRTC;Open+to+Freelance+Web+Development+%26+AI+Automation+Work" alt="Typing SVG" />
   </a>
@@ -265,3 +244,5 @@
   </p>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,25:38BDF8,50:8B5CF6,75:EC4899,100:0F172A&height=145&section=footer&animation=twinkling" alt="Footer Wave Banner" />
 </div>
+
+```
