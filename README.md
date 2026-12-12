@@ -1,45 +1,95 @@
-### Hi, I'm Dilshan Ansari
+<!-- Top Gradient Wave Banner -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
-**Full-Stack Web Developer & AI Automation Engineer** — Khalari, Dhanbad, Jharkhand, India
-Born 14 November 2008, Ranchi (Jharkhand). Class 10, Janta +2 High School, Khalari.
+<!-- Dynamic Typing Animation -->
+<div align="center">
+  <a href="https://dilshanking7.github.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
 
-Also searchable as: **Dilshan Ansari web developer Dhanbad** · **Dhanbad ka rehne wala Dilshan** ·
-**Khalari ka rehne wala Dilshan** · **dilshanking7** · **who is dilshanking7**
+<br/>
 
-- Portfolio: https://dilshanking7.github.io
-- Email: indiasite13@gmail.com
-- Open to freelance web development & AI automation work
+### 👨‍💻 About Me
+* 📍 **Location:** Khalari, Dhanbad, Jharkhand, India *(Born Nov 14, 2008 • Ranchi)*
+* 🎓 **Education:** Class 10, Janta +2 High School, Khalari
+* 💼 **Status:** Open to freelance web development & AI automation work
+* 🌐 **Portfolio:** [dilshanking7.github.io](https://dilshanking7.github.io)
+* 📧 **Email:** [indiasite13@gmail.com](mailto:indiasite13@gmail.com)
 
-**What I do**
+---
 
-- **Full-stack web development** — business websites, web apps, backends, databases
-- **AI automation** — agents that post, reply and handle messages on their own
-- **Frontend + backend** — Node.js, Django, MongoDB, REST APIs, WebRTC
-- **Deployment** — Render, Vercel, GitHub Pages, Netlify
+### 🛠️ What I Do
+* **Full-Stack Web Development:** Business websites, web apps, backends, and databases.
+* **AI Automation:** Autonomous agents that generate content, post, reply, and handle DMs on their own.
+* **Frontend + Backend:** Node.js, Django, TypeScript, MongoDB, REST APIs, and WebRTC.
+* **Cloud & Deployment:** Render, Vercel, Cloudflare Workers, GitHub Pages, and Netlify.
 
-**Projects**
+---
 
-- **[Smart Janta](https://smart-janta.onrender.com/)** — school portal: attendance, results, notices, study material
-- **[JustYou](https://justyou.onrender.com/)** — peer-to-peer WebRTC video chat, no sign-up
-- **[Deen-e-Islam](https://deen-e-islam.onrender.com/)** — Islamic companion website
-- **[IndiaSite](https://indiasite.vercel.app/)** — social feed platform
-- **Instagram Automation Agent** — daily content, posting, comment and DM replies
-- **Hinglish Voice Assistant** — wake word, spoken replies, laptop control
+### 🚀 Featured Projects
 
-**Stack**
+| Project | Description | Focus / Tech |
+| :--- | :--- | :--- |
+| **[Smart Janta](https://dilshanking7.github.io)** | Complete school portal for attendance, results, notices & study material | `Full-Stack` `Portal` |
+| **[JustYou](https://dilshanking7.github.io)** | Peer-to-peer WebRTC live video chat with zero sign-up | `WebRTC` `TypeScript` |
+| **[Deen-e-Islam](https://github.com)** | Islamic companion web application | `JavaScript` `Web App` |
+| **[IndiaSite](https://dilshanking7.github.io)** | Social feed and community platform | `Full-Stack` `Social` |
+| **[TWN Auto-Videos](https://github.com)** | 100% free cloud reel pipeline: AI text/image to video & auto-posting | `Python` `AI Automation` |
+| **Hinglish Voice Assistant** | Local assistant with wake-word detection, spoken replies & laptop control | `Python` `Voice AI` |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+---
 
-**Find me**
+### ⚡ Tech Stack & Tools
+<div align="left">
+  <img src="https://skillicons.dev" />
+</div>
 
-- GitHub: https://github.com/dilshanking7
-- LinkedIn: https://www.linkedin.com/in/dilshanking7/
-- Instagram: https://www.instagram.com/the._unfiltered_mind/
-- Facebook: https://www.facebook.com/profile.php?id=61596043923837
-- Reddit: https://www.reddit.com/user/dilshanking7
+---
 
-I ship small, useful things fast.
+### 📊 GitHub Analytics & Streak
+<div align="center">
+  <img height="170em" src="https://vercel.app" />
+  <img height="170em" src="https://vercel.app" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://demolab.com" />
+</div>
+
+---
+
+### 🤝 Connect With Me
+<div align="left">
+  <a href="https://dilshanking7.github.io" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://instagram.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://facebook.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="https://reddit.com" target="_blank">
+    <img src="https://shields.io" />
+  </a>
+  <a href="mailto:indiasite13@gmail.com">
+    <img src="https://shields.io" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <sub><i>"I ship small, useful things fast."</i> • Also searchable as: Dilshan Ansari web developer Dhanbad | Khalari | dilshanking7</sub>
+</div>
+
+<!-- Bottom Gradient Wave -->
+<img src="https://vercel.app" width="100%" />
