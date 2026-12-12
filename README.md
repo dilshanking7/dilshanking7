@@ -1,9 +1,9 @@
 <!-- =====================================================================
      GITHUB PROFILE README — DILSHAN ANSARI (@dilshanking7)
-     Theme: Mint-Teal & Pastel Pink + Cyber Blue Accents
+     GitHub-Safe Colorful Banners, Typing SVGs, Badges & Stats
      ===================================================================== -->
 
-<!-- TOP ANIMATED WAVE BANNER -->
+<!-- TOP ANIMATED MULTI-COLOUR WAVE BANNER -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:2DD4BF,100:F472B6&height=200&section=header&text=Dilshan%20Ansari&fontSize=55&fontColor=ffffff&animation=fadeIn" alt="Dilshan Ansari Header Banner" />
 </div>
@@ -11,7 +11,7 @@
 <!-- TYPING SVG SUB-HEADER & PROFILE VIEWS -->
 <div align="center">
   <a href="https://dilshanking7.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=0F172A&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=48&lines=I+ship+small%2C+useful+things+fast.+%F0%9F%9A%80;Full-Stack+Web+Developer+%26+AI+Automation+Engineer;Node.js+%7C+Django+%7C+TypeScript+%7C+MongoDB+%7C+WebRTC;Open+to+Freelance+Web+Development+%26+AI+Automation+Work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3000&pause=900&color=0284C7&center=true&vCenter=true&multiline=false&repeat=true&width=920&height=48&lines=I+ship+small%2C+useful+things+fast.+%F0%9F%9A%80;Full-Stack+Web+Developer+%26+AI+Automation+Engineer;Node.js+%7C+Django+%7C+TypeScript+%7C+MongoDB+%7C+WebRTC;Open+to+Freelance+Web+Development+%26+AI+Automation+Work" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -26,51 +26,50 @@
 </div>
 
 <!-- ANIMATED COLOURFUL SECTION DIVIDER -->
-<img width="100%" height="6" src="https://capsule-render.vercel.app/api?type=rect&color=0:F472B6,35:2DD4BF,70:0284C7,100:A855F7&height=6" alt="Animated Divider" />
+<img width="100%" height="8" src="https://capsule-render.vercel.app/api?type=rect&color=0:F472B6,35:2DD4BF,70:0284C7,100:A855F7&height=8" alt="Animated Divider" />
 
-<!-- ABOUT ME WITH PINK & MINT-TEAL STYLING -->
+<!-- ABOUT ME -->
 <h2>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving Hand" />
-  <font color="#0F172A"><b>About Me</b></font>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving Hand" /> About Me
 </h2>
 
-<table border="2" bordercolor="#F472B6" bgcolor="#FBCFE8">
+<table>
   <tr>
-    <td width="63%" valign="top" bgcolor="#FFFFFF">
-      <h3><font color="#0F172A" size="5"><b><i>Hi there, I'm Dilshan Ansari!</i></b></font></h3>
-      <p><font color="#1E293B" size="3">
-        I'm a <font color="#0284C7"><b>Full-Stack Web Developer &amp; AI Automation Engineer</b></font> based in <font color="#0F766E"><b>Khalari, Dhanbad, Jharkhand, India</b></font> (Born Nov 14, 2008, Ranchi), currently studying in <font color="#DB2777"><b>Class 10 at Janta +2 High School, Khalari</b></font>.
-      </font></p>
+    <td width="63%" valign="top">
+      <h3>Hi there, I'm Dilshan Ansari!</h3>
+      <p>
+        I'm a <b>Full-Stack Web Developer &amp; AI Automation Engineer</b> based in <b>Khalari, Dhanbad, Jharkhand, India</b> (Born Nov 14, 2008, Ranchi), currently studying in <b>Class 10 at Janta +2 High School, Khalari</b>.
+      </p>
       <blockquote>
-        <font color="#0F172A" size="3"><b><i>"I ship small, useful things fast."</i></b></font> <font color="#334155">— Open to freelance web development &amp; AI automation work.</font>
+        <i>"I ship small, useful things fast."</i> — Open to freelance web development &amp; AI automation work.
       </blockquote>
       <ul>
-        <li><font color="#0284C7">🌐 <b>Full-Stack Web Development:</b></font> <font color="#1E293B">Business websites, web apps, backends, and databases.</font></li>
-        <li><font color="#7C3AED">🤖 <b>AI Automation:</b></font> <font color="#1E293B">Autonomous agents that generate content, post, reply, and handle DMs on their own.</font></li>
-        <li><font color="#0F766E">⚡ <b>Frontend + Backend:</b></font> <font color="#1E293B">Node.js, Django, TypeScript, MongoDB, REST APIs, and WebRTC.</font></li>
-        <li><font color="#DB2777">☁️ <b>Cloud &amp; Deployment:</b></font> <font color="#1E293B">Render, Vercel, Cloudflare Workers, GitHub Pages, and Netlify.</font></li>
+        <li>🌐 <b>Full-Stack Web Development:</b> Business websites, web apps, backends, and databases.</li>
+        <li>🤖 <b>AI Automation:</b> Autonomous agents that generate content, post, reply, and handle DMs on their own.</li>
+        <li>⚡ <b>Frontend + Backend:</b> Node.js, Django, TypeScript, MongoDB, REST APIs, and WebRTC.</li>
+        <li>☁️ <b>Cloud &amp; Deployment:</b> Render, Vercel, Cloudflare Workers, GitHub Pages, and Netlify.</li>
       </ul>
       <p>
-        <font color="#0284C7">🌐 <b>Portfolio:</b></font> <a href="https://dilshanking7.github.io"><font color="#0F766E"><b>dilshanking7.github.io</b></font></a> &nbsp;|&nbsp;
-        <font color="#DB2777">📩 <b>Email:</b></font> <a href="mailto:indiasite13@gmail.com"><font color="#DB2777"><b>indiasite13@gmail.com</b></font></a>
+        🌐 <b>Portfolio:</b> <a href="https://dilshanking7.github.io">dilshanking7.github.io</a> &nbsp;|&nbsp;
+        📩 <b>Email:</b> <a href="mailto:indiasite13@gmail.com">indiasite13@gmail.com</a>
       </p>
     </td>
-    <td width="37%" align="center" valign="middle" bgcolor="#2DD4BF">
+    <td width="37%" align="center" valign="middle">
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding Animation" />
       <br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=22&duration=2600&pause=800&color=0F172A&center=true&vCenter=true&multiline=false&repeat=true&width=300&height=42&lines=Code+%E2%9C%A8+Create+%F0%9F%9A%80;Automate+%E2%9A%A1+Ship+%F0%9F%94%A5" alt="Stylized Cursive Tag" />
+      <img src="https://readme-typing-svg.demolab.com?font=Pacifico&weight=400&size=22&duration=2600&pause=800&color=EC4899&center=true&vCenter=true&multiline=false&repeat=true&width=320&height=44&lines=Code+%E2%9C%A8+Create+%F0%9F%9A%80;Automate+%E2%9A%A1+Ship+%F0%9F%94%A5" alt="Stylized Cursive Tag" />
     </td>
   </tr>
 </table>
 
 <!-- ANIMATED COLOURFUL WAVE TRANSITION BETWEEN SECTIONS -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:F472B6,50:2DD4BF,100:0284C7&height=65&section=header&animation=fadeIn" alt="Colorful Wave Divider" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:F472B6,50:2DD4BF,100:0284C7&height=70&section=header&animation=fadeIn" alt="Colorful Wave Divider" />
 </div>
 
 <!-- CONNECT WITH ME (COLOURFUL INTERACTIVE BADGES) -->
 <div align="center">
-  <h2><font color="#0F172A">🌐 Connect With Me</font></h2>
+  <h2>🌐 Connect With Me</h2>
   <p>
     <a href="https://dilshanking7.github.io" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio" />
@@ -97,12 +96,12 @@
 </div>
 
 <!-- ANIMATED COLOURFUL STRIP -->
-<img width="100%" height="6" src="https://capsule-render.vercel.app/api?type=rect&color=0:2DD4BF,35:F472B6,70:7C3AED,100:0284C7&height=6" alt="Colorful Strip" />
+<img width="100%" height="8" src="https://capsule-render.vercel.app/api?type=rect&color=0:2DD4BF,35:F472B6,70:7C3AED,100:0284C7&height=8" alt="Colorful Strip" />
 
 <!-- TECH STACK & TOOLS -->
 <div align="center">
-  <h2><font color="#0F172A">🛠️ Tech Stack &amp; Tools</font></h2>
-  <p><i><b><font color="#0F172A">Languages, Frameworks, Databases, Cloud Platforms &amp; Developer Tools I build with daily</font></b></i></p>
+  <h2>🛠️ Tech Stack &amp; Tools</h2>
+  <p><i>Languages, Frameworks, Databases, Cloud Platforms &amp; Developer Tools I build with daily</i></p>
   <br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,django,js,ts,nodejs,mongodb,html,css,webrtc,cloudflare,vercel,netlify,linux,git,github,vscode&perline=8" alt="Tech Stack Icons" />
@@ -131,60 +130,60 @@
 
 <!-- ANIMATED COLOURFUL WAVE DIVIDER BEFORE PROJECTS -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:0284C7,50:2DD4BF,100:F472B6&height=65&section=header&animation=fadeIn" alt="Projects Wave Divider" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:0284C7,50:2DD4BF,100:F472B6&height=70&section=header&animation=fadeIn" alt="Projects Wave Divider" />
 </div>
 
 <!-- FEATURED PROJECTS TABLE -->
 <div align="center">
-  <h2><font color="#0F172A">🚀 Featured Projects</font></h2>
-  <p><i><font color="#334155">Practical full-stack applications, real-time WebRTC platforms, and autonomous AI pipelines</font></i></p>
+  <h2>🚀 Featured Projects</h2>
+  <p><i>Practical full-stack applications, real-time WebRTC platforms, and autonomous AI pipelines</i></p>
 </div>
 
-<table border="2" bordercolor="#F472B6">
+<table>
   <thead>
-    <tr bgcolor="#0F766E">
-      <th align="left" width="22%"><font color="#FFFFFF">Project</font></th>
-      <th align="left" width="48%"><font color="#FFFFFF">Description</font></th>
-      <th align="left" width="18%"><font color="#FFFFFF">Tech Stack</font></th>
-      <th align="center" width="12%"><font color="#FFFFFF">Link</font></th>
+    <tr>
+      <th align="left" width="22%">Project</th>
+      <th align="left" width="48%">Description</th>
+      <th align="left" width="18%">Tech Stack</th>
+      <th align="center" width="12%">Link</th>
     </tr>
   </thead>
-  <tbody bgcolor="#FFFFFF">
+  <tbody>
     <tr>
-      <td><font color="#0284C7"><b>🏫 Smart Janta</b></font></td>
-      <td><font color="#1E293B">School portal for attendance, results, notices, and study material.</font></td>
+      <td><b>🏫 Smart Janta</b></td>
+      <td>School portal for attendance, results, notices, and study material.</td>
       <td><code>Full-Stack</code> <code>Web Portal</code></td>
-      <td align="center"><a href="https://dilshanking7.github.io"><font color="#0F766E"><b>Live Demo ↗</b></font></a></td>
+      <td align="center"><a href="https://dilshanking7.github.io"><b>Live Demo ↗</b></a></td>
     </tr>
-    <tr bgcolor="#FDF2F8">
-      <td><font color="#DB2777"><b>📹 JustYou</b></font></td>
-      <td><font color="#1E293B">Peer-to-peer WebRTC live video chat with zero sign-up.</font></td>
+    <tr>
+      <td><b>📹 JustYou</b></td>
+      <td>Peer-to-peer WebRTC live video chat with zero sign-up.</td>
       <td><code>WebRTC</code> <code>TypeScript</code></td>
-      <td align="center"><a href="https://dilshanking7.github.io"><font color="#DB2777"><b>Live Demo ↗</b></font></a></td>
+      <td align="center"><a href="https://dilshanking7.github.io"><b>Live Demo ↗</b></a></td>
     </tr>
     <tr>
-      <td><font color="#059669"><b>🕌 Deen-e-Islam</b></font></td>
-      <td><font color="#1E293B">Islamic companion web application.</font></td>
+      <td><b>🕌 Deen-e-Islam</b></td>
+      <td>Islamic companion web application.</td>
       <td><code>JavaScript</code> <code>Web App</code></td>
-      <td align="center"><a href="https://github.com/dilshanking7/deen-e-islam"><font color="#059669"><b>Source Code ↗</b></font></a></td>
-    </tr>
-    <tr bgcolor="#FDF2F8">
-      <td><font color="#0284C7"><b>🌏 IndiaSite</b></font></td>
-      <td><font color="#1E293B">Social feed and community platform.</font></td>
-      <td><code>Full-Stack</code> <code>Social</code></td>
-      <td align="center"><a href="https://dilshanking7.github.io"><font color="#0284C7"><b>Live Demo ↗</b></font></a></td>
+      <td align="center"><a href="https://github.com/dilshanking7/deen-e-islam"><b>Source Code ↗</b></a></td>
     </tr>
     <tr>
-      <td><font color="#7C3AED"><b>🎬 TWN Auto-Videos</b></font></td>
-      <td><font color="#1E293B">100% free cloud reel pipeline: AI text/image to video &amp; auto-posting on Instagram &amp; YouTube.</font></td>
-      <td><code>Python</code> <code>AI Automation</code></td>
-      <td align="center"><a href="https://github.com/dilshanking7/twn-auto-videos"><font color="#7C3AED"><b>Source Code ↗</b></font></a></td>
+      <td><b>🌏 IndiaSite</b></td>
+      <td>Social feed and community platform.</td>
+      <td><code>Full-Stack</code> <code>Social</code></td>
+      <td align="center"><a href="https://dilshanking7.github.io"><b>Live Demo ↗</b></a></td>
     </tr>
-    <tr bgcolor="#FDF2F8">
-      <td><font color="#D97706"><b>🎙️ Hinglish Voice Assistant</b></font></td>
-      <td><font color="#1E293B">Local laptop assistant with wake-word detection, Indian spoken replies &amp; laptop control.</font></td>
+    <tr>
+      <td><b>🎬 TWN Auto-Videos</b></td>
+      <td>100% free cloud reel pipeline: AI text/image to video &amp; auto-posting on Instagram &amp; YouTube.</td>
+      <td><code>Python</code> <code>AI Automation</code></td>
+      <td align="center"><a href="https://github.com/dilshanking7/twn-auto-videos"><b>Source Code ↗</b></a></td>
+    </tr>
+    <tr>
+      <td><b>🎙️ Hinglish Voice Assistant</b></td>
+      <td>Local laptop assistant with wake-word detection, Indian spoken replies &amp; laptop control.</td>
       <td><code>Python</code> <code>Voice AI</code></td>
-      <td align="center"><a href="https://github.com/dilshanking7"><font color="#D97706"><b>Explore ↗</b></font></a></td>
+      <td align="center"><a href="https://github.com/dilshanking7"><b>Explore ↗</b></a></td>
     </tr>
   </tbody>
 </table>
@@ -193,7 +192,7 @@
 
 <!-- LIVE GITHUB STATS & ANALYTICS -->
 <div align="center">
-  <h2><font color="#0F172A">📊 GitHub Stats &amp; Coding Activity</font></h2>
+  <h2>📊 GitHub Stats &amp; Coding Activity</h2>
   <p>
     <img height="175" src="https://github-readme-stats.vercel.app/api?username=dilshanking7&show_icons=true&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&icon_color=F472B6&border_color=F472B6&hide_border=false" alt="Dilshan Ansari GitHub Stats" />
     <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshanking7&layout=compact&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&border_color=2DD4BF&hide_border=false" alt="Top Languages" />
@@ -206,7 +205,7 @@
 <!-- FOOTER & SUBTLE SEO KEYWORDS -->
 <div align="center">
   <p>
-    <i><font color="#1E293B">Thanks for visiting! Feel free to check out my repositories or reach out for freelance collaborations.</font></i>
+    <i>Thanks for visiting! Feel free to check out my repositories or reach out for freelance collaborations.</i>
   </p>
   <p>
     <sub>
