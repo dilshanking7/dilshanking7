@@ -13,7 +13,7 @@
   </a>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=dilshanking7&label=PROFILE%20VISITS&color=7C3AED&style=for-the-badge" alt="Profile visits" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-EC4899?style=for-the-badge&logo= handshake&logoColor=white" alt="Open to collaboration" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration" />
   <a href="mailto:indiasite13@gmail.com">
     <img src="https://img.shields.io/badge/LET'S%20TALK-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" />
   </a>
