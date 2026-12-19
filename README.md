@@ -1,113 +1,125 @@
-<!-- DILSHAN ANSARI | Colorful animated GitHub profile -->
+<!-- Dilshan Ansari | GitHub profile README -->
 
 <div align="center">
-  <img width="100%" src="https://img.shields.io/badge/DILSHAN%20ANSARI-6D28D9?style=for-the-badge&labelColor=DB2777" alt="Colorful Dilshan Ansari banner"/>
+  <img src="https://raw.githubusercontent.com/dilshanking7/dilshanking7/main/assets/profile-banner.svg" width="100%" alt="Dilshan Ansari — Full-stack developer and AI automation builder"/>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=650&color=EC4899&center=true&vCenter=true&width=850&height=55&lines=I+turn+ideas+into+real+web+products+%F0%9F%9A%80;Full-Stack+Web+Developer+%F0%9F%92%BB;AI+Automation+Builder+%F0%9F%A4%96;Always+learning.+Always+building.+%E2%9C%A8" alt="Animated typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=850&height=52&lines=I+build+useful+digital+products+%F0%9F%9A%80;Full-Stack+Web+Developer+%F0%9F%92%BB;AI+%26+Workflow+Automation+%F0%9F%A4%96;Turning+ideas+into+working+software+%E2%9C%A8" alt="Animated introduction"/>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=dilshanking7&style=for-the-badge&color=8B5CF6&label=VISITORS" alt="Profile visitors"/>
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Open to collaboration"/>
-  <a href="mailto:indiasite13@gmail.com"><img src="https://img.shields.io/badge/CONTACT-LET'S%20BUILD-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact"/></a>
+  <a href="https://github.com/dilshanking7"><img src="https://komarev.com/ghpvc/?username=dilshanking7&style=flat-square&color=8b5cf6&label=PROFILE+VIEWS" alt="Profile views"/></a>
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-ec4899?style=flat-square" alt="Open to collaboration"/>
+  <a href="mailto:indiasite13@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Contact"/></a>
 </div>
 
 <br/>
 
+## 👋 Hey, I'm Dilshan
+
+I enjoy building things that solve real problems — from responsive websites and full-stack apps to AI-powered workflows and automation tools.
+
+- 🌐 **Web development:** responsive interfaces and practical web apps
+- 🤖 **AI & automation:** agents, content workflows and integrations
+- ⚙️ **Backend engineering:** APIs, authentication and data-driven features
+- 🚀 **Builder mindset:** learn, ship, improve, repeat
+
 <div align="center">
-  <img align="right" width="34%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated developer coding"/>
+  <img src="https://img.shields.io/badge/CURRENTLY-LEARNING%20%26%20BUILDING-7c3aed?style=for-the-badge" alt="Currently learning and building"/>
 </div>
 
-## 🌟 Hello, I'm Dilshan!
+---
 
-I build **websites, full-stack applications, and AI-powered automations**. I enjoy experimenting with technology and turning practical ideas into useful digital products.
-
-- 🌐 Creating responsive websites and web applications
-- 🤖 Exploring AI agents and workflow automation
-- ⚙️ Building APIs, backend services, and integrations
-- 🚀 Learning by shipping real projects
-
-<br clear="right"/>
-
-<div align="center">✨ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✨</div>
-
-## 🎨 Tech playground
+## 🧰 Technologies I work with
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,django,mongodb,git,github,vscode,linux,cloudflare,vercel,netlify&perline=8" alt="Technology icons"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/FRONTEND-EC4899?style=for-the-badge" alt="Frontend"/>
-  <img src="https://img.shields.io/badge/BACKEND-6366F1?style=for-the-badge" alt="Backend"/>
-  <img src="https://img.shields.io/badge/AI%20%26%20AUTOMATION-0891B2?style=for-the-badge" alt="AI and automation"/>
-  <img src="https://img.shields.io/badge/CLOUD-F97316?style=for-the-badge" alt="Cloud"/>
-</div>
-
-<div align="center">✨ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✨</div>
-
-## 🚀 Featured creations
-
-<div align="center">
-
-<a href="https://dropping-ai.vercel.app"><img src="https://img.shields.io/badge/DROPPING%20AI-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Dropping AI"/></a>
-<br/>
-**Social media automation** · Instagram, Facebook & WhatsApp workflows
-
-<a href="https://smart-janta.onrender.com"><img src="https://img.shields.io/badge/SMART%20JANTA-059669?style=for-the-badge" alt="Smart Janta"/></a>
-<br/>
-**School digital platform** · Dashboards, communication and school tools
-
-<a href="https://github.com/dilshanking7/islamic-reel-studio"><img src="https://img.shields.io/badge/ISLAMIC%20REEL%20STUDIO-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Islamic Reel Studio"/></a>
-<br/>
-**Automated reel creator** · Script-to-video content pipeline
-
-<a href="https://github.com/dilshanking7/twn-auto-videos"><img src="https://img.shields.io/badge/TWN%20AUTO%20VIDEOS-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="TWN Auto Videos"/></a>
-<br/>
-**Cloud video pipeline** · AI-assisted video generation and publishing
-
-<a href="https://github.com/dilshanking7/islaam-e-deen"><img src="https://img.shields.io/badge/ISLAAM--E--DEEN-0F766E?style=for-the-badge" alt="Islaam-e-Deen"/></a>
-<br/>
-**Islamic learning experience** · Learn, practice and share
-
-<a href="https://dilshanking7.github.io"><img src="https://img.shields.io/badge/DK7%20HUB-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DK7 Hub"/></a>
-<br/>
-**Creator ecosystem** · Apps, games and developer projects
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,django,mongodb,git,github,vscode,linux,cloudflare,vercel&perline=7" alt="Technology stack"/>
 </div>
 
 <div align="center">
-  <a href="https://github.com/dilshanking7?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
+  <sub>Frontend · Backend · Databases · Developer tools · Cloud & deployment</sub>
 </div>
 
-<div align="center">✨ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✨</div>
+---
+
+## 🚀 Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://dropping-ai.vercel.app">Dropping AI</a></h3>
+      Social media automation for Instagram, Facebook and WhatsApp workflows.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/AI-Automation-7c3aed?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Workflow-Tools-ec4899?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏫 <a href="https://smart-janta.onrender.com">Smart Janta</a></h3>
+      A school digital platform with dashboards, communication and school tools.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Education-Web%20App-059669?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Platform-Full%20Stack-0ea5e9?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/dilshanking7/islamic-reel-studio">Islamic Reel Studio</a></h3>
+      Automated reel creation project focused on a script-to-video publishing pipeline.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Video-Automation-db2777?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Content-Pipeline-7c3aed?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://github.com/dilshanking7/twn-auto-videos">TWN Auto Videos</a></h3>
+      An AI-assisted cloud video generation and publishing workflow.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Cloud-Pipeline-0284c7?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Video-AI-8b5cf6?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📖 <a href="https://github.com/dilshanking7/islaam-e-deen">Islaam-e-Deen</a></h3>
+      An Islamic learning experience built around learning, practice and sharing.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Learning-Web-0f766e?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://dilshanking7.github.io">DK7 Hub</a></h3>
+      A creator ecosystem concept for apps, games and developer projects.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Creator-Ecosystem-f97316?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/dilshanking7?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20ALL%20REPOSITORIES-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Browse all repositories"/></a>
+</div>
+
+---
 
 ## 📊 GitHub activity
 
 <div align="center">
-
-### 🐍 Contribution animation
-<img src="https://raw.githubusercontent.com/dilshanking7/dilshanking7/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
-
-### 📈 Contribution timeline
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dilshanking7&bg_color=0d1117&color=c9d1d9&line=ec4899&point=22d3ee&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-
-### 🏆 GitHub profile summary
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilshanking7&theme=tokyonight" width="100%" alt="GitHub profile contribution summary"/>
-
+  <img src="https://raw.githubusercontent.com/dilshanking7/dilshanking7/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph"/>
+  <br/><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilshanking7&theme=tokyonight" width="100%" alt="GitHub contribution summary"/>
 </div>
 
-<div align="center">✨ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✨</div>
+---
 
-## 🌍 Let's connect
+## 🌍 Find me around the web
 
 <div align="center">
-  <a href="https://dilshanking7.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/dilshanking7"><img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/dilshanking7/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/the_unfiltered_mind/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="mailto:indiasite13@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://dilshanking7.github.io"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/dilshanking7"><img src="https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/dilshanking7/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/the_unfiltered_mind/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:indiasite13@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
+<br/>
+
 <div align="center">
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&height=42&lines=Thanks+for+stopping+by!+%E2%9C%A8;Keep+creating.+Keep+shipping.+%F0%9F%9A%80" alt="Animated goodbye"/>
-  <br/>
-  <img src="https://img.shields.io/badge/MAKE%20IT%20REAL-6D28D9?style=for-the-badge&labelColor=DB2777" alt="Make it real"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=42&lines=Thanks+for+visiting!+%E2%9C%A8;Keep+learning.+Keep+building.+%F0%9F%9A%80" alt="Animated goodbye"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/dilshanking7/dilshanking7/main/assets/profile-footer.svg" width="100%" alt="Make it real — learn, build, improve, repeat"/>
 </div>
