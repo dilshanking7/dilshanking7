@@ -45,10 +45,31 @@ I build **websites, full-stack applications, and AI-powered automations**. I enj
 ## 🚀 Featured creations
 
 <div align="center">
-  <a href="https://smart-janta.onrender.com"><img src="https://img.shields.io/badge/Smart Janta project card-7C3AED?style=for-the-badge" alt="Smart Janta project card"/></a>
-  <a href="https://github.com/dilshanking7/islamic-reel-studio"><img src="https://img.shields.io/badge/Islamic Reel Studio project card-7C3AED?style=for-the-badge" alt="Islamic Reel Studio project card"/></a>
-  <a href="https://github.com/dilshanking7/islaam-e-deen"><img src="https://img.shields.io/badge/Islaam-e-Deen project card-7C3AED?style=for-the-badge" alt="Islaam-e-Deen project card"/></a>
-  <a href="https://dilshanking7.github.io"><img src="https://img.shields.io/badge/DK7 Hub project card-7C3AED?style=for-the-badge" alt="DK7 Hub project card"/></a>
+
+<a href="https://dropping-ai.vercel.app"><img src="https://img.shields.io/badge/DROPPING%20AI-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Dropping AI"/></a>
+<br/>
+**Social media automation** · Instagram, Facebook & WhatsApp workflows
+
+<a href="https://smart-janta.onrender.com"><img src="https://img.shields.io/badge/SMART%20JANTA-059669?style=for-the-badge" alt="Smart Janta"/></a>
+<br/>
+**School digital platform** · Dashboards, communication and school tools
+
+<a href="https://github.com/dilshanking7/islamic-reel-studio"><img src="https://img.shields.io/badge/ISLAMIC%20REEL%20STUDIO-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Islamic Reel Studio"/></a>
+<br/>
+**Automated reel creator** · Script-to-video content pipeline
+
+<a href="https://github.com/dilshanking7/twn-auto-videos"><img src="https://img.shields.io/badge/TWN%20AUTO%20VIDEOS-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="TWN Auto Videos"/></a>
+<br/>
+**Cloud video pipeline** · AI-assisted video generation and publishing
+
+<a href="https://github.com/dilshanking7/islaam-e-deen"><img src="https://img.shields.io/badge/ISLAAM--E--DEEN-0F766E?style=for-the-badge" alt="Islaam-e-Deen"/></a>
+<br/>
+**Islamic learning experience** · Learn, practice and share
+
+<a href="https://dilshanking7.github.io"><img src="https://img.shields.io/badge/DK7%20HUB-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="DK7 Hub"/></a>
+<br/>
+**Creator ecosystem** · Apps, games and developer projects
+
 </div>
 
 <div align="center">
@@ -60,8 +81,17 @@ I build **websites, full-stack applications, and AI-powered automations**. I enj
 ## 📊 GitHub activity
 
 <div align="center">
-      <br/><br/>
-  </div>
+
+### 🐍 Contribution animation
+<img src="https://raw.githubusercontent.com/dilshanking7/dilshanking7/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
+
+### 📈 Contribution timeline
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dilshanking7&bg_color=0d1117&color=c9d1d9&line=ec4899&point=22d3ee&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+
+### 🏆 GitHub profile summary
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dilshanking7&theme=tokyonight" width="100%" alt="GitHub profile contribution summary"/>
+
+</div>
 
 <div align="center">✨ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✨</div>
 
